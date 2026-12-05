@@ -1,7 +1,7 @@
 See Also：[https://web.dev/articles/optimize-long-tasks?utm_source=devtools&utm_campaign=stable](https://web.dev/articles/optimize-long-tasks?utm_source=devtools&utm_campaign=stable)
 
 
-![[React的background render 2026-12-05 13.09.14.excalidraw|822]]
+![[React的background render 2026-12-05 13.09.14.excalidraw|1007]]
 
 React中，在action之外、直接由`setState()`、`dispatchReducer()`等触发的render为blocking render，该render以及commit在一个完整的browser task内，因此如果render耗时较长那么很可能引起卡顿，浏览器无法及时响应render期间的ui event。
 
