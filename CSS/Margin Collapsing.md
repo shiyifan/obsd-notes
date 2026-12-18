@@ -1,6 +1,5 @@
 在**垂直方向**上，元素的`margin-top`与`margin-bottom`可能会发生collapsing。最终collapsing元素间的距离为两个margin中较大的那一个。
 
-
 1. 相邻两个sibling元素的top与bottom的margin会发生collapsing：
 	![[Margin Collapsing 2026-12-19 01.07.53.excalidraw|939]]
 
@@ -11,3 +10,4 @@
 
 	即使父元素无`margin-top`或`margin-bottom`也会发生collapsing,此时子元素的margin位于父元素外，**并影响与父元素同级的其他元素。**
 
+> 创建新的Blocking Formatting Context会避免margin collapsing.
