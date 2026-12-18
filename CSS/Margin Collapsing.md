@@ -10,3 +10,4 @@
 	同样，对于父子元素的`margin-bottom`，除了以上情况外，若指定了父元素的`height`或`min-height`，也会发生collapsing（此时子元素的`margin-bottom`不会**对与父元素同级的其他元素**起作用，仅父元素自身的`margin-bottom`起作用）。
 
 	即使父元素无`margin-top`或`margin-bottom`也会发生collapsing,此时子元素的margin位于父元素外，**并影响与父元素同级的其他元素。**
+
