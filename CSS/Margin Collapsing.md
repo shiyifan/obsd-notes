@@ -10,4 +10,5 @@
 
 	即使父元素无`margin-top`或`margin-bottom`也会发生collapsing,此时子元素的margin位于父元素外，**并影响与父元素同级的其他元素。**
 
+
 > 创建新的Blocking Formatting Context会避免margin collapsing.
