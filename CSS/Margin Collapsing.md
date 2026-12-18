@@ -1,1 +1,1 @@
-在垂直方向上
+在垂直方向上，元素的`margin-top`与`margin-bottom`可能会发生collapsing。
