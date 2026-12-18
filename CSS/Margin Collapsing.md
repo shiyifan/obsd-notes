@@ -5,4 +5,4 @@
 ![[Margin Collapsing 2026-12-19 01.07.53.excalidraw|939]]
 ## Parent and Descendants Collapsing
 2. 父元素与子元素间会发生collapsing
-	如果在父元素的`margin-top`与子元素
+	如果在父元素的`margin-top`与子元素的`margin-top`间没有border，padding，inline以及blocking formatting context的
