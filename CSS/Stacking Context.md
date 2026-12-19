@@ -3,5 +3,5 @@
 
 由于stacking context由某些元素创建，因此多个stacking context构成一棵类似于DOM的树：
 ![[Stacking Context 2026-12-20 07.49.24.excalidraw]]
-在树中同层级中各stacking context的z轴
+在树中同层级中各stacking context的z轴顺序如下：
 ![[Stacking Context 2026-12-20 04.25.21.excalidraw|723]]
