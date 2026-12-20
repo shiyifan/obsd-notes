@@ -5,3 +5,4 @@
 ![[Stacking Context 2026-12-20 07.49.24.excalidraw]]
 在树中同层级中各stacking context的z轴顺序如下：
 ![[Stacking Context 2026-12-20 04.25.21.excalidraw|723]]
+每个创建stacking context的element作为**一个整体**参与parent stacking context中的z轴绘制顺序。
