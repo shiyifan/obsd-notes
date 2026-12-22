@@ -4,3 +4,5 @@ float元素会浮在其父元素的左侧或右侧。并使**其他元素的inli
 ![[CSS Float 2026-12-22 08.22.48.excalidraw|1120]]
 所以，如果没有创建blocking format context的父元素仅包含float元素时，父元素的高度为0。
 
+`absolute` positioned以及`float`元素的区别：
+- absolute元素从正常的web布局流程中
