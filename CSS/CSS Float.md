@@ -6,4 +6,4 @@ float元素会浮在其父元素的左侧或右侧。并使**其他元素的inli
 
 `position: absolute`以及`float`元素的区别：
 - absolute元素从默认的web布局流程中移除，它的位置不会被其他元素影响也不会影响其他元素的位置。
-- 
+- float元素**未完全从web布局流程中移除**，仍然会影响其他元素的inline内容。
