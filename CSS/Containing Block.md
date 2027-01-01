@@ -28,4 +28,4 @@
 4. [`absolute`与`fixed`的其他情况](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Display/Containing_block#identifying_the_containing_block)
 
 
-`<html>`位于initial containing block中，该block的尺寸与
+`<html>`位于initial containing block中，该block的尺寸与viewport尺寸相同
