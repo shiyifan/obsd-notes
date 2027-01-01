@@ -1,3 +1,3 @@
 元素的位置与大小通常受到它们的containing block的影响。
 ![[Containing Block 2027-01-01 10.31.42.excalidraw|485]]
-默认情况下，element的containing block是*最近的**block-level parent element**的content box*。
+一般情况下，element的containing block是*最近的**block-level parent element**的content box*。
