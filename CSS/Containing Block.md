@@ -8,3 +8,4 @@
 
 **一个element的containing block完全取决于它的`position`属性。**
 
+![[Containing Block 2027-01-01 18.40.19.excalidraw]]
