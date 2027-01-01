@@ -14,3 +14,4 @@
 ![[Containing Block 2027-01-01 22.36.39.excalidraw|579]]
 3. `position: fixed`
 ![[Containing Block 2027-01-01 22.56.44.excalidraw|631]]
+4. [``](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Display/Containing_block#identifying_the_containing_block)
