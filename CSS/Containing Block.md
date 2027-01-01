@@ -7,4 +7,5 @@
 
 一般情况下，element的containing block是*最近的**block-level parent element**的**content box**或者padding box*。
 
-一个element的containing block
+**一个element的containing block完全取决于它的`position`属性。**
+
