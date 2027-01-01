@@ -13,4 +13,4 @@
 2. `position: absolute;`
 ![[Containing Block 2027-01-01 22.36.39.excalidraw|579]]
 3. `position: fixed`
-4. 
+![[Containing Block 2027-01-01 22.56.44.excalidraw]]
