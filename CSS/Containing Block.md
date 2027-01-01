@@ -8,5 +8,7 @@
 
 **一个element的containing block完全取决于它的`position`属性。**
 
+- `position: static | relative | sticky;`
 ![[Containing Block 2027-01-01 18.40.19.excalidraw|680]]
-![[Containing Block 2027-01-01 22.36.39.excalidraw]]
+- `position: absolute;`
+![[Containing Block 2027-01-01 22.36.39.excalidraw|579]]
