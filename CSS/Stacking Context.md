@@ -1,4 +1,4 @@
-ux> 注意：`z-index`属性用于设置**positioned element**的z轴顺序。对于non-positioned element无效。
+> 注意：`z-index`属性用于设置**positioned element**的z轴顺序。对于non-positioned element无效。
 
 在同一stacking context下，html element的z轴绘制顺序：
 ![[Stacking Context 2026-12-20 06.42.09.excalidraw|921]]
